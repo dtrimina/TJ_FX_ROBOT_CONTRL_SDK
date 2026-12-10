@@ -114,7 +114,7 @@
 
 ### 1.4 不使用动态库，源码调用
 
-    使用contrlSDK100343为例, 假设调用代码文件main.cpp在和 contrlSDK 同级目录文件夹workspace下， 
+    使用contrlSDK100343为例, 假设调用代码文件main.cpp在和 contrlSDK100343 同级目录文件夹workspace下， 
     目录树为：
     ...
     |---contrlSDK100343
@@ -155,7 +155,7 @@
         任务完成,释放机器人以便别的程序或者用户连接机器人
 
 ## 1.5  接口详解
-[控制SDK MarvinSDK.h](contrlSDK/MarvinSDK.h)
+[控制SDK MarvinSDK.h](contrlSDK100343/MarvinSDK.h)
     
     注意：所有左右臂相关接口都是后缀_A或_B表示， _A 为左臂 _B 为右臂
 

@@ -278,7 +278,6 @@ TJ_FX_ROBOT_CONTRL_SDK/
 ├── python_doc_kine.md         # Python 计算 SDK API
 ├── CommonConfig/              # 机型配置文件 *.MvKDCfg
 ├── contrlSDK100343/           # 控制 SDK 源码（当前维护版本）
-├── contrlSDK/                 # 控制 SDK 旧版本（不再维护）
 ├── kinematicsSDK/             # 计算 SDK 源码
 ├── interferenceCheck/         # 干涉检测源码
 ├── SDK_PYTHON/                # Python 包 + 预编译动态库
@@ -309,7 +308,7 @@ TJ_FX_ROBOT_CONTRL_SDK/
 
 ```bash
 # Linux：编译控制库 + 计算库 + 干涉检测，并复制到运行目录
-./marvinSDK_ubuntu_100343.sh        # 老版本控制协议用 ./marvinSDK_ubuntu.sh
+./marvinSDK_ubuntu_100343.sh
 
 # Windows
 marvinSDK_windows_100343.bat
@@ -325,7 +324,7 @@ cd ../kinematicsSDK
 g++ *.cpp -Wall -O2 -fPIC -shared -o libKine.so -lpthread -lrt
 ```
 
-> **版本必须匹配：** 控制系统 100343 及以上只能配 `contrlSDK100343`；100343 之前的控制器用旧的 `contrlSDK`（已停止维护）。升级后请重新编译并替换 `SDK_PYTHON/`、`DEMO_C++/` 下的动态库。
+> **版本必须匹配：** 控制系统须为 100343 及以上，配套 `contrlSDK100343`；本仓库不再提供 100343 之前控制器使用的旧 SDK。升级后请重新编译并替换 `SDK_PYTHON/`、`DEMO_C++/` 下的动态库。
 
 更详细的平台差异、Python 专用 DLL 编译参数见 [SDK_PYTHON/readme.md](SDK_PYTHON/readme.md) 和 [DEMO_C++/readme.md](DEMO_C++/readme.md)。
 

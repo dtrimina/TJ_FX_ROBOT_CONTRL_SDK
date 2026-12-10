@@ -60,8 +60,8 @@
 ## 1.3 SDK库文件编译
 
     使用自动化编译脚本：
-        master下marvinSDK_windows.bat运行可自动编译C++和python调用的dll文件
-        master下marvinSDK_ubuntu.sh运行可自动编译C++和python调用的so文件
+        master下marvinSDK_windows_100343.bat运行可自动编译C++和python调用的dll文件
+        master下marvinSDK_ubuntu_100343.sh运行可自动编译C++和python调用的so文件
 
     
     手动编译指令 ：   
